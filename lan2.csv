@@ -1,0 +1,185 @@
+﻿cau_hoi,goc_4bit,lan2
+Machine learning là gì?,"1. **Định nghĩa**: Machine learning là một nhánh của trí tuệ nhân tạo (AI) giúp máy tính học từ dữ liệu mà không cần được lập trình rõ ràng.  
+2. **Giải thích**: Machine learning sử dụng các thuật toán để phân tích dữ liệu và tìm ra quy luật, từ đó đưa ra dự đoán hoặc quyết định. Điều này giúp máy tính cải thiện khả năng thực hiện nhiệm vụ theo thời gian.  
+3. **Ví dụ**: Khi bạn dùng ứng dụng nhận diện khuôn mặt để mở cửa, máy tính học từ nhiều hình ảnh để nhận biết khuôn mặt của bạn, không cần phải lập trình từng chi tiết.","Định nghĩa: Machine learning là lĩnh vực dùng dữ liệu để xây dựng quy tắc hoặc hàm có thể đưa ra dự đoán hoặc quyết định.
+Giải thích: Quy tắc có thể thay đổi theo dữ liệu và mục tiêu. Nó không phải là chương trình cứng được viết theo quy tắc người đặt ra.
+Ví dụ: Hệ thống xem lịch sử mua hàng để gợi ý sản phẩm khi người dùng xem danh mục."
+Học có giám sát khác học không giám sát thế nào?,"1. **Định nghĩa**: Học có giám sát là quá trình huấn luyện mô hình bằng dữ liệu được đánh dấu, trong khi học không giám sát là quá trình huấn luyện mô hình bằng dữ liệu không có nhãn.
+
+2. **Giải thích**: Học có giám sát giúp mô hình học từ các ví dụ được phân loại, để dự đoán đúng loại. Học không giám sát giúp mô hình phát hiện cấu trúc ẩn trong dữ liệu mà không cần biết trước gì.
+
+3. **Ví dụ**: Học có giám sát như nhận diện hình ảnh người với dữ liệu có nhãn ""người"" hoặc ""không phải người"". Học không giám sát như phân nhóm khách hàng dựa trên hành vi mua hàng mà không biết trước từng nhóm đó là gì.","Định nghĩa: Học có giám sát sử dụng cặp đầu vào và nhãn để tìm quy luật, còn học không giám sát chỉ xem mẫu theo cách nào đó.
+Giải thích: Nhãn giúp hệ thống biết gì là cần tìm, nhưng không có nhãn vẫn có thể tìm mẫu quan trọng. Hai cách có thể kết hợp.
+Ví dụ: Ứng dụng nhận diện ảnh có thể dùng ảnh gắn nhãn để học, rồi dùng ảnh chưa có nhãn để thử."
+Phân loại khác hồi quy ở đâu?,"1. **Định nghĩa**: Phân loại và hồi quy là hai loại nhiệm vụ trong học máy. Phân loại dùng để dự đoán một lớp (ví dụ: spam hay không spam), trong khi hồi quy dùng để dự đoán một giá trị liên tục (ví dụ: giá nhà).
+
+2. **Giải thích**: Phân loại đưa ra kết quả là một lớp, trong khi hồi quy đưa ra kết quả là một số. Ví dụ, phân loại dùng để nhận diện hình ảnh, còn hồi quy dùng để dự đoán giá cả.
+
+3. **Ví dụ**: Phân loại dùng để phân biệt email là spam hay không spam, trong khi hồi quy dùng để dự đoán giá nhà dựa trên diện tích và vị trí.","Định nghĩa: Phân loại dự đoán lớp của quan sát, còn hồi quy dự đoán giá trị liên tục.
+Giải thích: Phân loại trả kết quả rời rạc, như “thấp”, “trung bình”, “cao”. Hồi quy trả kết quả liên tục, như 2.3 hoặc 100. Hai mục đích khác nhau.
+Ví dụ: Hệ thống nhận xét 1000 bài viết và đưa ra nhãn “spam” hoặc “không spam” là phân loại."
+Overfitting là gì?,"1. **Định nghĩa**: Overfitting là hiện tượng mô hình học máy (machine learning) học quá tốt dữ liệu huấn luyện, đến mức không còn hiệu quả trên dữ liệu mới.  
+
+2. **Giải thích**: Khi mô hình quá phức tạp hoặc huấn luyện quá nhiều, nó có thể học các đặc điểm riêng của dữ liệu huấn luyện, dẫn đến suy giảm khả năng dự đoán trên dữ liệu chưa thấy.  
+
+3. **Ví dụ**: Giả sử bạn huấn luyện một mô hình nhận diện hình ảnh để phân biệt chó và猫, nhưng mô hình chỉ học cách nhận ra hình ảnh trong tập huấn luyện của bạn (ví dụ: hình ảnh chó với bộ lông trắng), thì khi gặp hình ảnh chó có bộ lông đen, mô hình có thể không phân biệt được do overfitting.","Định nghĩa: Overfitting xảy ra khi mô hình học quá nhiều chi tiết trong dữ liệu huấn luyện, làm giảm khả năng phù hợp với dữ liệu mới.
+Giải thích: Mô hình có thể ghi nhớ mẫu cụ thể thay vì tìm quy luật chung. Cần kiểm tra trên dữ liệu chưa từng gặp.
+Ví dụ: Mô hình dự đoán kết quả thi dựa vào 1000 bài viết giống bài test có thể sai với bài mới."
+Underfitting là gì?,"1. **Định nghĩa**: Underfitting là hiện tượng mô hình không học được các đặc điểm quan trọng từ dữ liệu, dẫn đến hiệu suất thấp trên cả tập train và test.  
+
+2. **Giải thích**: Underfitting xảy ra khi mô hình quá đơn giản để mô tả dữ liệu, không thể bắt đầu các mẫu phức tạp, do đó không thể đạt được kết quả tốt. Điều này thường xảy ra khi mô hình không được huấn luyện đủ hoặc có quá ít tham số.  
+
+3. **Ví dụ**: Khi xây dựng mô hình hồi quy để dự đoán giá nhà, nếu chỉ sử dụng một đặc trưng duy nhất (ví dụ: diện tích) mà không xét đến số phòng, thì mô hình sẽ underfitting vì nó không thể捕捉 được các yếu tố ảnh hưởng quan trọng đến giá nhà.","Định nghĩa: Underfitting là khi mô hình không học đủ quy luật để giải thích dữ liệu tốt.
+Giải thích: Quá ít thông tin hoặc quá đơn giản có thể khiến mô hình bỏ qua mẫu quan trọng. Cần cân bằng giữa độ phức tạp và dữ liệu có sẵn.
+Ví dụ: Hệ thống chỉ nhận 2 từ để phân loại câu hỏi là underfitting."
+Vì sao cần tập validation?,"1. **Định nghĩa**: Validation là quá trình kiểm tra mô hình học máy trên dữ liệu không thuộc tập huấn luyện, để đánh giá khả năng generalization của mô hình.  
+2. **Giải thích**: Validation giúp phát hiện các vấn đề như overfitting (mô hình học quá tốt trên dữ liệu huấn luyện) và đảm bảo mô hình hoạt động tốt trên dữ liệu mới.  
+3. **Ví dụ**: Khi xây dựng mô hình phân loại hình ảnh, bạn chia dữ liệu thành 3 tập: huấn luyện, validation, test. Sau khi huấn luyện, bạn dùng tập validation để điều chỉnh hyperparameters và chọn mô hình tốt nhất trước khi kiểm tra trên tập test.","Định nghĩa: Tập validation dùng để ước lượng hiệu năng của hệ thống trên dữ liệu mới, không dùng trong quá trình xây dựng.
+Giải thích: Nếu chỉ dùng dữ liệu xây dựng, kết quả có thể quá tốt với dữ liệu đó. Cần chia dữ liệu thành ba phần để đánh giá toàn diện.
+Ví dụ: Nếu chỉ dùng dữ liệu xây dựng để chọn tham số, kết quả có thể tốt hơn với dữ liệu đó."
+Tập test dùng để làm gì?,"1. **Định nghĩa**: Tập test là tập hợp các dữ liệu được dùng để kiểm tra hiệu quả của mô hình học máy.  
+2. **Giải thích**: Tập test giúp đánh giá khả năng generalization (dự đoán chính xác trên dữ liệu mới) của mô hình. Mô hình cần học từ tập train, nhưng không được tiếp xúc với tập test để tránh gian lận.  
+3. **Ví dụ**: Khi xây dựng mô hình phân loại email là spam hay không, tập test chứa các email chưa từng thấy sẽ giúp kiểm tra xem mô hình có thể nhận biết đúng spam không trong tình huống thực tế.","Định nghĩa: Tập test chứa dữ liệu dùng để ước lượng mức độ tốt của hệ thống khi gặp tình huống mới.
+Giải thích: Nó nên khác với dữ liệu dùng để xây dựng hệ thống. Kết quả trên tập test phản ánh khả năng thực tế, không chỉ cách hệ thống xử lý dữ liệu đã gặp.
+Ví dụ: Khi xây dựng chương trình nhận diện ảnh, tập test nên có ảnh không có trong dữ liệu huấn luyện."
+Baseline là gì?,"1. **Định nghĩa**: Baseline là một giá trị hoặc mô hình được dùng làm基准 (điểm tham chiếu) để so sánh hiệu quả của các phương pháp khác trong học máy.  
+
+2. **Giải thích**: Baseline thường được chọn là phương pháp đơn giản nhất, giúp đánh giá mức độ cải tiến của các thuật toán phức tạp. Nó giúp xác định xem các phương pháp mới có thực sự tốt hơn hay không.  
+
+3. **Ví dụ**: Trong bài toán phân loại hình ảnh, baseline có thể là mô hình chỉ dựa trên màu sắc của hình ảnh, trong khi các phương pháp tốt hơn có thể sử dụng đặc trưng phức tạp như hình dạng, độ sáng, v.v.","Định nghĩa: Baseline là hệ thống hoặc kết quả được dùng làm so sánh để đánh giá cách cải tiến.
+Giải thích: Nó nên đơn giản, dễ triển khai và có thể được dùng để xác định cải tiến có ý nghĩa hay không. Cần minh bạch cách chọn.
+Ví dụ: Trong nhận diện ảnh, baseline có thể là cách chọn ảnh có nhiều chữ trong khung."
+Accuracy là gì?,"1. **Định nghĩa**: Accuracy là tỷ lệ phần trăm các dự đoán đúng so với tổng số dự đoán.  
+2. **Giải thích**: Accuracy đo lường mức độ chính xác của một mô hình học máy trong việc phân loại hoặc dự đoán. Nó được tính bằng số lượng dự đoán đúng chia cho tổng số dự đoán.  
+3. **Ví dụ**: Khi phân loại email là spam hay không, nếu trong 100 email được kiểm tra, 95 email được phân loại đúng, thì accuracy là 95%.","Định nghĩa: Accuracy là tỷ lệ trường hợp hệ thống trả lời đúng trên tổng số trường hợp xét.
+Giải thích: Nó không phản ánh tốt xấu của hệ thống khi dữ liệu không cân bằng. Cần xem cùng nhiều chỉ số khác.
+Ví dụ: Trong 100 câu, 90 câu đúng thì accuracy là 90%."
+Precision khác recall thế nào?,"1. **Định nghĩa**: Precision là tỷ lệ các kết quả đúng trong số các kết quả được trả về, còn Recall là tỷ lệ các kết quả đúng trong số các kết quả thực sự tồn tại.  
+
+2. **Giải thích**: Precision đo lường mức độ chính xác của các kết quả được đưa ra, trong khi Recall đo lường mức độ hoàn thiện của việc tìm kiếm các kết quả đúng. Hai chỉ số này thường được cân bằng trong việc đánh giá mô hình phân loại.  
+
+3. **Ví dụ**: Giả sử bạn đang xây dựng một hệ thống tìm kiếm bệnh nhân trong bệnh viện. Precision cao có nghĩa là khi bạn tìm thấy một bệnh nhân, đó là bệnh nhân đúng. Recall cao có nghĩa là bạn không bỏ sót bất kỳ bệnh nhân nào trong danh sách cần tìm.","Định nghĩa: Precision là tỷ lệ giữa các kết quả đúng và tổng số kết quả được hệ thống đưa ra; recall là tỷ lệ giữa các kết quả đúng và số kết quả thực sự có trong tập dữ liệu.
+Giải thích: Precision quan tâm đến bao nhiêu phần kết quả được đưa ra là đúng; recall quan tâm đến bao nhiêu phần kết quả thực sự được tìm thấy. Hai chỉ số có thể mâu thuẫn nhau.
+Ví dụ: Trong 100 kết quả, 80 đúng và 20 sai: precision là 0,8; nếu chỉ có 60 kết quả đúng thì recall là 0,6."
+F1 score là gì?,"1. **Định nghĩa**: F1 score là một chỉ số đo lường hiệu suất của một mô hình phân loại trong học máy.  
+2. **Giải thích**: F1 score là trung bình调 harmonic giữa độ chính xác (precision) và độ recall, giúp đánh giá sự cân bằng giữa hai tiêu chí này.  
+3. **Ví dụ**: Trong việc phân loại email spam, nếu một mô hình có nhiều lỗi nhầm lẫn giữa spam và không spam, F1 score sẽ cho thấy mức độ cân bằng giữa khả năng phát hiện spam (recall) và khả năng không nhầm lẫn (precision).","Định nghĩa: F1 score là chỉ số đo độ chính xác và độ phủ của một hệ thống phân loại.
+Giải thích: Nó là trung bình điều hòa giữa độ chính xác và độ phủ. Nếu dữ liệu mất cân bằng, F1 vẫn phản ánh cả hai khía cạnh.
+Ví dụ: Trong 100 bệnh nhân, 80 được nhận đúng và 20 không được nhận. F1 cho trường hợp này là 0,8."
+Confusion matrix cho biết điều gì?,"1. **Định nghĩa**: Confusion matrix là một bảng số liệu dùng để đánh giá độ chính xác của một mô hình phân loại.  
+2. **Giải thích**: Bảng này cho biết số lượng mẫu được phân loại đúng và sai trong từng lớp, giúp xác định các lỗi phổ biến và hiệu quả của mô hình.  
+3. **Ví dụ**: Khi phân loại email là spam hay không, confusion matrix sẽ cho biết bao nhiêu email spam được nhận diện đúng, bao nhiêu email không spam bị nhầm thành spam, và ngược lại.","Định nghĩa: Confusion matrix là bảng so sánh dự đoán với nhãn thật trong một phân loại.
+Giải thích: Nó cho biết số mẫu được phân loại đúng và sai trong từng lớp. Bảng này có thể được dùng để tính độ đo như độ chính xác hoặc độ nhạy.
+Ví dụ: Nếu 100 mẫu có 20 được phân loại đúng về nhóm A, 15 đúng về nhóm B và 65 sai, thì 20 + 15 = 35 mẫu được phân loại đúng về nhóm A hoặc B."
+Dữ liệu mất cân bằng gây vấn đề gì?,"1. **Định nghĩa**: Dữ liệu mất cân bằng là tình trạng trong đó một lớp trong tập dữ liệu có số lượng mẫu ít hơn nhiều so với các lớp khác.  
+2. **Giải thích**: Điều này khiến mô hình học máy khó học đúng quy luật của lớp ít mẫu, dẫn đến việc mô hình không hiệu quả hoặc không chính xác khi áp dụng vào thực tế.  
+3. **Ví dụ**: Trong việc phân loại email spam, nếu số email spam rất ít so với email hợp lệ, mô hình có thể học sai, dễ nhầm lẫn email hợp lệ với spam, dẫn đến tỷ lệ sai sót cao.","Định nghĩa: Dữ liệu mất cân bằng là số mẫu trong một lớp hoặc nhóm chiếm phần lớn so với các lớp hoặc nhóm khác.
+Giải thích: Hệ thống có thể ưu tiên nhóm phổ biến và bỏ sót nhóm ít mẫu. Cần xem xét cả số mẫu và ngữ cảnh khi đánh giá.
+Ví dụ: 90% mẫu trong tập dữ liệu về bệnh nhân khỏe mạnh và 10% về bệnh nhân mới mắc bệnh."
+Loss function là gì?,"1. **Định nghĩa**: Loss function là một hàm số được dùng để đo mức độ sai lệch giữa giá trị thực tế và giá trị dự đoán trong quá trình huấn luyện mô hình học máy.
+
+2. **Giải thích**: Loss function giúp mô hình biết được ""sai bao nhiêu"" khi dự đoán, từ đó điều chỉnh các tham số của mô hình để giảm thiểu sai lệch. Đây là yếu tố quan trọng để tối ưu hóa mô hình.
+
+3. **Ví dụ**: Khi huấn luyện mô hình phân loại hình ảnh, loss function sẽ đo khoảng cách giữa dự đoán của mô hình (ví dụ: ""đây là một con chó"") và nhãn thực tế (ví dụ: ""đây là một con chó""). Mô hình sẽ điều chỉnh các tham số để giảm giá trị của loss function.","Định nghĩa: Loss function đo mức chênh lệch giữa đầu ra dự đoán và giá trị đúng.
+Giải thích: Nó giúp hệ thống biết cần điều chỉnh gì khi dự đoán sai. Loss nhỏ không chắc là dự đoán tốt nhất.
+Ví dụ: Nếu dự đoán 300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+Gradient descent hoạt động thế nào?,"1. **Định nghĩa**: Gradient descent là một phương pháp tối ưu hóa dùng để tìm giá trị nhỏ nhất của một hàm số.  
+2. **Giải thích**: Nó hoạt động bằng cách cập nhật giá trị của các tham số theo hướng ngược với gradient (đạo hàm) của hàm mục tiêu, nhằm giảm dần giá trị hàm đến một điểm cực tiểu.  
+3. **Ví dụ**: Trong học máy, gradient descent được dùng để điều chỉnh các trọng số trong mô hình hồi quy, giúp mô hình học từ dữ liệu và giảm sai số dự đoán.","Định nghĩa: Gradient descent cập nhật tham số theo hướng giảm độ dốc của hàm mục tiêu tại điểm hiện tại.
+Giải thích: Mỗi bước đi theo hướng có thể được điều chỉnh bằng tốc độ học. Độ dốc có thể thay đổi theo điểm. Quá trình có thể dừng khi thay đổi nhỏ hoặc đạt điều kiện.
+Ví dụ: Trong bài toán tìm điểm thấp nhất, thuật toán đi theo hướng có độ dốc âm để giảm giá trị."
+Learning rate quá lớn thì sao?,"1. **Định nghĩa**: Learning rate là tốc độ với đó mô hình học từ dữ liệu.  
+2. **Giải thích**: Nếu learning rate quá lớn, mô hình có thể không học được đúng cách do cập nhật tham số quá nhanh, dẫn đến mất phương hướng hoặc không hội tụ.  
+3. **Ví dụ**: Khi huấn luyện mô hình nhận diện hình ảnh, nếu learning rate quá lớn, mô hình có thể bị ""văng"" khỏi điểm tối ưu, khiến chính xác giảm hoặc không hội tụ.","Định nghĩa: Learning rate là tốc độ cập nhật tham số theo hướng giảm hàm mất mát.
+Giải thích: Nếu quá lớn, tham số có thể vượt qua điểm tối địa phương hoặc không hội tụ. Giá trị phù hợp phụ thuộc bài toán và cách chọn.
+Ví dụ: Trong huấn luyện nhận diện ảnh, learning rate 0.1 có thể khiến mô hình quay về giá trị ban đầu trước khi ổn định."
+Epoch khác batch thế nào?,"1. **Định nghĩa**: Epoch là số lần toàn bộ dữ liệu được đưa vào mô hình để huấn luyện, trong khi batch là số lượng mẫu dữ liệu được xử lý cùng lúc trong một lần cập nhật trọng số.
+
+2. **Giải thích**: Trong quá trình huấn luyện, dữ liệu được chia thành các batch nhỏ. Mỗi epoch bao gồm việc lặp qua toàn bộ tập dữ liệu, tức là xử lý tất cả các batch trong tập dữ liệu. Batch giúp làm giảm thời gian tính toán và tăng hiệu quả huấn luyện.
+
+3. **Ví dụ**: Giả sử bạn có 1000 mẫu dữ liệu và batch size là 100. Trong một epoch, mô hình sẽ xử lý 10 batch (1000/100 = 10). Sau khi hoàn thành 10 batch, đó là một epoch. Nếu bạn muốn huấn luyện thêm 2 epoch, thì mô hình sẽ lặp lại quá trình này 2 lần.","Định nghĩa: Epoch là số lần dữ liệu toàn bộ tập được lặp qua một lần theo kế hoạch. Batch là số mẫu được xử lý cùng lúc trong một bước tính toán.
+Giải thích: Một epoch có thể gồm nhiều batch. Batch nhỏ giúp hệ thống xử lý nhanh hơn nhưng có thể làm tăng độ trễ. Batch lớn thường cần bộ nhớ lớn hơn.
+Ví dụ: Nếu có 1000 mẫu và batch 200, một epoch gồm 5 lần lặp qua 200 mẫu."
+Regularization dùng để làm gì?,"1. **Định nghĩa**: Regularization là kỹ thuật dùng để ngăn mô hình học quá mức (overfitting).  
+2. **Giải thích**: Regularization giúp mô hình học tốt hơn trên dữ liệu train nhưng vẫn giữ được khả năng generalization trên dữ liệu test bằng cách thêm một hàm phạt vào hàm mất mát.  
+3. **Ví dụ**: Khi huấn luyện mô hình phân loại hình ảnh, nếu không regularization, mô hình có thể học các đặc trưng riêng của tập train và không nhận biết được hình ảnh mới. Việc thêm L2 regularization sẽ giúp mô hình không phụ thuộc quá nhiều vào các đặc trưng riêng, giúp nó hoạt động tốt hơn trên dữ liệu mới.","Định nghĩa: Regularization giới hạn độ phức tạp của mô hình để tránh nó quá phù hợp với dữ liệu huấn luyện.
+Giải thích: Nó giúp mô hình hoạt động tốt hơn trên dữ liệu mới nhưng không chắc là cần bao nhiêu. Quá ít có thể không đủ, quá nhiều có thể làm mô hình kém.
+Ví dụ: Hệ thống gợi ý có thể hạn chế số biến đổi mới để tránh gợi ý quá nhiều thứ chưa từng được dùng."
+Mạng neural là gì?,"1. **Định nghĩa**: Mạng neural là một loại mô hình toán học được thiết kế để mô phỏng quá trình hoạt động của não người, giúp máy tính học từ dữ liệu.  
+
+2. **Giải thích**: Mạng neural gồm nhiều lớp ""nơ-ron"" trừu tượng, mỗi lớp xử lý dữ liệu và truyền tín hiệu sang lớp tiếp theo. Nó quan trọng vì có thể học và cải thiện khả năng dự đoán theo thời gian.  
+
+3. **Ví dụ**: Mạng neural được sử dụng trong nhận diện khuôn mặt, nơi nó học từ hình ảnh để phân biệt giữa các khuôn mặt khác nhau.","Định nghĩa: Mạng neural gồm nhiều tầng xử lý, mỗi tầng nhận đầu vào từ một hoặc nhiều tầng trước.
+Giải thích: Mỗi tầng có thể học cách kết hợp đầu vào theo cách khác nhau. Mạng thường cần nhiều tầng để biểu diễn quan hệ phức tạp.
+Ví dụ: Mạng có 3 tầng có thể nhận chuỗi chữ rồi biến đổi thành biểu diễn số rồi đưa ra kết luận."
+Token là gì?,"1. **Định nghĩa**: Token là một đơn vị nhỏ trong dữ liệu, thường được dùng để phân tích và xử lý văn bản trong AI/ML.  
+2. **Giải thích**: Token giúp chia văn bản thành các phần nhỏ hơn, như từ, từ khóa hoặc ký tự, để mô hình AI có thể xử lý và học từ dữ liệu đó.  
+3. **Ví dụ**: Khi bạn nhập một câu vào một chatbot AI, câu đó sẽ được chia thành các token như ""Tôi"", ""muốn"", ""hỏi"", ""về"", ""AI"", và sau đó mô hình sẽ sử dụng các token này để trả lời.","Định nghĩa: Token là đơn vị nhỏ nhất được hệ thống nhận ra, có thể là từ, ký tự hoặc biểu tượng đặc biệt.
+Giải thích: Token hóa giúp hệ thống xử lý văn bản thành dạng có thể quan sát. Token dài có thể chứa nhiều nghĩa.
+Ví dụ: “tháng 3” có thể là một token hoặc hai token tùy cách chia."
+Embedding là gì?,"1. **Định nghĩa**: Embedding là quá trình chuyển đổi dữ liệu thành dạng vector (một mảng số) để biểu diễn ý nghĩa của dữ liệu đó.  
+
+2. **Giải thích**: Embedding giúp máy học hiểu và xử lý dữ liệu một cách hiệu quả bằng cách biểu diễn các đối tượng như từ, hình ảnh hoặc văn bản dưới dạng số, giúp mô hình học được mối quan hệ giữa các đối tượng.  
+
+3. **Ví dụ**: Khi xử lý văn bản, embedding có thể chuyển đổi từ khóa ""tôi"" thành một vector số, giúp mô hình hiểu rằng từ ""tôi"" có ý nghĩa khác so với từ ""anh"" trong ngữ cảnh.","Định nghĩa: Embedding là cách biểu diễn các đối tượng bằng số để giữ được quan hệ ngữ nghĩa trong không gian số.
+Giải thích: Các từ gần nhau về nghĩa thường có embedding gần nhau. Cách xây dựng phụ thuộc vào mục tiêu và dữ liệu.
+Ví dụ: Từ “bàn” và “ghế” có embedding gần nhau hơn “bàn” và “đèn”."
+Attention trong Transformer làm gì?,"1. **Định nghĩa**: Attention là một cơ chế trong mô hình Transformer giúp mô hình tập trung vào các phần quan trọng của dữ liệu khi xử lý thông tin.
+
+2. **Giải thích**: Attention cho phép mô hình xác định các phần dữ liệu quan trọng hơn để sử dụng khi xử lý từng phần. Điều này giúp mô hình hiểu và dự đoán tốt hơn, đặc biệt khi dữ liệu phức tạp.
+
+3. **Ví dụ**: Trong việc dịch câu tiếng Anh sang tiếng Việt, Attention giúp mô hình tập trung vào từ ""dog"" trong câu ""The dog is running"" để hiểu rằng từ này quan trọng hơn so với từ ""is"" hoặc ""running"".","Định nghĩa: Attention kết nối các thành phần trong đầu vào theo quan hệ quan trọng, thường được dùng để xác định phần nào cần xem trước khi xử lý phần khác.
+Giải thích: Nó có thể ưu tiên thông tin gần hoặc liên quan hơn. Kết quả phụ thuộc vào cách tính quan hệ và trọng số.
+Ví dụ: Trong câu “Tôi yêu bạn”, attention có thể gắn nhiều hơn với “yêu” khi cần hiểu tình cảm."
+Pretrained model là gì?,"1. **Định nghĩa**: Pretrained model là một mô hình học máy đã được huấn luyện trên một tập dữ liệu lớn trước khi được sử dụng.  
+
+2. **Giải thích**: Mô hình này được huấn luyện để thực hiện nhiều nhiệm vụ khác nhau, sau đó có thể được điều chỉnh (fine-tuned) để phù hợp với một tác vụ cụ thể. Điều này giúp tiết kiệm thời gian và tài nguyên trong quá trình huấn luyện.  
+
+3. **Ví dụ**: Một mô hình ngôn ngữ như BERT được pretrained trên một lượng lớn văn bản, sau đó có thể được fine-tuned để thực hiện nhiệm vụ phân loại văn bản hoặc dịch tiếng Anh sang tiếng Việt.","Định nghĩa: Pretrained model là hệ thống đã được huấn luyện trên dữ liệu lớn trước khi được sử dụng cho một tác vụ cụ thể.
+Giải thích: Nó có thể được điều chỉnh thêm để phù hợp với nhiệm vụ mới. Dữ liệu và cấu trúc ban đầu vẫn ảnh hưởng đến kết quả.
+Ví dụ: Hệ thống nhận diện ảnh có thể được sử dụng để nhận diện bệnh trong ảnh y tế sau khi được điều chỉnh."
+Fine-tuning là gì?,"1. **Định nghĩa**: Fine-tuning là quá trình điều chỉnh mô hình học máy để làm tốt hơn trên một nhiệm vụ cụ thể.  
+2. **Giải thích**: Fine-tuning thường được thực hiện bằng cách huấn luyện lại mô hình trên dữ liệu liên quan đến nhiệm vụ đó, giúp mô hình thích nghi tốt hơn với yêu cầu thực tế.  
+3. **Ví dụ**: Khi bạn muốn dùng một mô hình ngôn ngữ như BERT để phân loại email, bạn sẽ fine-tune BERT trên tập dữ liệu email để nó có thể nhận biết email spam một cách chính xác hơn.","Định nghĩa: Fine-tuning là quá trình điều chỉnh mô hình đã có để phù hợp với dữ liệu hoặc nhiệm vụ mới.
+Giải thích: Mô hình có thể giữ phần chung rồi học lại các thành phần liên quan đến nhiệm vụ mới. Cách này thường nhanh hơn xây dựng từ đầu.
+Ví dụ: Nhóm có thể lấy mô hình ngôn ngữ tiếng Anh rồi chỉnh lại để nhận diện câu tiếng Việt."
+LoRA khác full fine-tuning ở điểm nào?,"1. **Định nghĩa**: LoRA là một phương pháp điều chỉnh mô hình lớn (large model) bằng cách thêm các lớp nhỏ, trong khi full fine-tuning là quá trình điều chỉnh toàn bộ mô hình từ đầu.  
+
+2. **Giải thích**: LoRA chỉ thay đổi các lớp nhỏ để tối ưu hóa hiệu suất mà không cần điều chỉnh toàn bộ mô hình. Full fine-tuning thì điều chỉnh toàn bộ mô hình, thường tốn nhiều tài nguyên hơn.  
+
+3. **Ví dụ**: LoRA được sử dụng để điều chỉnh mô hình ngôn ngữ như GPT-3 mà chỉ thay đổi một số lớp nhỏ, trong khi full fine-tuning thì phải điều chỉnh cả mô hình từ đầu để phù hợp với dữ liệu mới.","Định nghĩa: LoRA thêm các trọng lượng nhỏ để điều chỉnh thay vì thay đổi toàn bộ mô hình.
+Giải thích: LoRA giữ phần lớn cấu trúc và tham số gốc, nên có thể dễ chuyển sang mô hình khác. Full fine-tuning thay đổi nhiều tham số hơn.
+Ví dụ: LoRA thêm 100 trọng lượng mới để điều chỉnh đầu cuối, còn full fine-tuning thay đổi toàn bộ 100 triệu tham số."
+QLoRA là gì?,"1. **Định nghĩa**: QLoRA là một phương pháp tối ưu hóa mô hình học máy, cho phép sử dụng các mô hình lớn mà không cần phải lưu trữ toàn bộ trọng số.  
+2. **Giải thích**: QLoRA kết hợp kỹ thuật quantization (giảm độ chính xác) và LoRA (tối ưu hóa trọng số) để giảm bộ nhớ và thời gian tính toán, giúp mô hình hoạt động hiệu quả trên các thiết bị có tài nguyên hạn chế.  
+3. **Ví dụ**: Một nhà phát triển muốn chạy một mô hình ngôn ngữ lớn như LLaMA trên một máy tính có bộ nhớ RAM chỉ 8GB. Bằng QLoRA, họ có thể giảm kích thước mô hình và vẫn giữ được hiệu suất tốt, cho phép mô hình thực hiện các nhiệm vụ như dịch văn bản hoặc phân tích cảm xúc.","Định nghĩa: QLoRA là phương pháp áp dụng trọng số thưa cho mô hình lớn để giảm bộ nhớ và thời gian tính toán.
+Giải thích: Trọng số thưa giữ một số trọng số quan trọng và bỏ các trọng số khác. Nó vẫn giữ tính biểu diễn nhưng có thể giới hạn độ chính xác.
+Ví dụ: Mô hình 70B có thể thưa 10% trọng số để chạy trên hệ thống có bộ nhớ hạn chế."
+RAG khác fine-tuning thế nào?,"1. **Định nghĩa**: RAG (Retrieval-Augmented Generation) là phương pháp kết hợp tìm kiếm và tạo nội dung, trong khi fine-tuning là quá trình điều chỉnh mô hình đã có để làm tốt một nhiệm vụ cụ thể.  
+
+2. **Giải thích**: RAG sử dụng dữ liệu bên ngoài để hỗ trợ tạo nội dung, giúp mô hình có thêm thông tin để sinh ra kết quả chính xác hơn. Fine-tuning thì chỉ điều chỉnh mô hình hiện có mà không thêm dữ liệu mới.  
+
+3. **Ví dụ**: RAG có thể được dùng để trả lời câu hỏi bằng cách tìm kiếm thông tin từ web rồi tạo câu trả lời. Fine-tuning thì dùng để huấn luyện mô hình nhận diện hình ảnh hoặc phân loại văn bản.","Định nghĩa: RAG tích hợp nguồn mới bằng cách trích xuất và tìm kiếm trước khi tạo câu trả lời, trong khi fine-tuning điều chỉnh mô hình để phù hợp với dữ liệu cụ thể.
+Giải thích: RAG giữ phần hiểu biết tổng quát, nên có thể áp dụng cho nhiều câu hỏi. Fine-tuning có thể tạo kết quả tốt hơn cho một tác vụ nhưng cần dữ liệu phù hợp.
+Ví dụ: RAG có thể tìm tài liệu mới để trả lời về AI/robot, trong khi fine-tuning có thể cải thiện câu trả lời về AI/robot cho một nhóm người dùng."
+Hallucination là gì?,"1. **Định nghĩa**: Hallucination là một lỗi trong quá trình xử lý thông tin, khi mô hình AI/ML tạo ra thông tin không chính xác hoặc không có thật.  
+
+2. **Giải thích**: Hallucination xảy ra khi mô hình không thể kiểm tra tính chính xác của thông tin, do đó có thể đưa ra kết luận sai hoặc tạo ra nội dung không thực tế. Điều này thường xảy ra khi mô hình dựa vào dữ liệu không đầy đủ hoặc không chính xác.  
+
+3. **Ví dụ**: Một mô hình AI được yêu cầu giải thích một câu chuyện kỳ lạ, ví dụ như ""Con người có thể bay bằng không"". Mô hình có thể trả lời rằng ""Có, con người có thể bay bằng không nếu họ sử dụng máy bay"", dù đây là một câu hỏi không có thật và không liên quan.","Định nghĩa: Hallucination là kết quả không phản ánh dữ liệu thật hoặc không có bằng chứng trong nguồn được chỉ định.
+Giải thích: Nó có thể xảy ra khi hệ thống tạo thông tin mới hoặc hiểu sai dữ liệu. Cần kiểm tra nguồn và bối cảnh.
+Ví dụ: Trang web nói một nhà máy ở thành phố A sản xuất 100.000 sản phẩm mỗi ngày, nhưng không có báo cáo nào nói đến nhà máy đó."
+Prompt engineering là gì?,"1. **Định nghĩa**: Prompt engineering là quá trình thiết kế và tối ưu hóa các prompt (dạng đầu vào) để giúp mô hình AI hiểu và trả lời chính xác hơn.  
+
+2. **Giải thích**: Prompt engineering giúp người dùng định hướng mô hình AI bằng cách cung cấp thông tin rõ ràng, cụ thể, từ đó mô hình có thể sinh ra các kết quả phù hợp hơn.  
+
+3. **Ví dụ**: Khi bạn muốn mô hình AI viết một bài thơ về mùa xuân, bạn có thể dùng prompt: ""Viết một bài thơ về mùa xuân, sử dụng hình ảnh thiên nhiên và cảm xúc nhẹ nhàng."" Prompt này giúp mô hình hiểu rõ yêu cầu và tạo ra bài thơ phù hợp.","Định nghĩa: Prompt engineering là việc thiết kế câu hỏi hoặc đầu vào để hệ thống trả lời phù hợp với mục tiêu.
+Giải thích: Câu hỏi nên nêu rõ yêu cầu và bối cảnh. Cách diễn đạt có thể ảnh hưởng đến kết quả.
+Ví dụ: “Trả lời bằng tiếng Việt về cách làm bánh mì nướng?” nêu rõ ngôn ngữ và chủ đề."
+Lượng tử hóa model là gì?,"1. **Định nghĩa**: Lượng tử hóa model là quá trình chuyển đổi một mô hình học máy (model) từ dạng thông thường sang dạng có thể chạy trên các thiết bị lượng tử.  
+
+2. **Giải thích**: Quá trình này cho phép mô hình học máy sử dụng các nguyên lý lượng tử để thực hiện các tính toán phức tạp hơn, nhanh hơn, hoặc hiệu quả hơn trong một số trường hợp cụ thể.  
+
+3. **Ví dụ**: Lượng tử hóa model có thể được áp dụng trong việc tối ưu hóa các thuật toán học máy cho việc phân tích dữ liệu lượng tử, nơi các mô hình thông thường không thể xử lý được các bài toán lượng tử phức tạp.","Định nghĩa: Lượng tử hóa model là quá trình chuyển đổi các phép toán trong model thành dạng phù hợp với cấu trúc của máy tính lượng tử.
+Giải thích: Các phép toán lượng tử thường được biểu diễn bằng qubit và phép toán trên qubit. Việc này khác với cách xử lý trên máy tính cổ điển.
+Ví dụ: Một phép toán tạo qubit có thể được biểu diễn bằng chuỗi qubit và phép toán được áp dụng lên chuỗi đó."
